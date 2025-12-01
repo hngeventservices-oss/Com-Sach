@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cơm Sạch Manager Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mali:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f3f4f6;
+      }
+      .font-hand {
+        font-family: 'Mali', cursive;
+      }
+      
+      /* PRINT FIXES */
+      @media print {
+        @page {
+          size: auto;
+          margin: 0mm; /* REMOVES BROWSER DEFAULT HEADER/FOOTER (URL, Date, Page #) */
+        }
+        body, #root, main {
+          height: auto !important;
+          overflow: visible !important;
+          background-color: white !important;
+          margin: 0 !important;
+        }
+        
+        /* Add internal padding to simulate page margins since @page margin is 0 */
+        body {
+            padding: 10mm;
+        }
+
+        /* Override any scrollable containers to be fully visible in print */
+        .overflow-y-auto, .overflow-x-auto {
+            overflow: visible !important;
+            height: auto !important;
+            max-height: none !important;
+        }
+        /* Hide scrollbars during print */
+        ::-webkit-scrollbar {
+          display: none;
+        }
+        /* Force background graphics for charts/colors */
+        * {
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

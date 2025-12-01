@@ -1,0 +1,8 @@
+{
+  "name": "ComSach Manager Pro",
+  "description": "Hệ thống quản lý toàn diện cho nhà hàng Cơm Sạch: Nhân sự, Kho, Chi phí và Doanh thu tích hợp AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
